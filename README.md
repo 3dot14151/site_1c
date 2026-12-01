@@ -1,6 +1,8 @@
-# site_1c
-Управление сайтом через 1С Предприятие. Apache24, MySQL, PHP, htaccess, sitemap.xml, robot.txt, DNS, SSL
+#1С: Управление сайтом компании.
 
+Сайт автора : https://master1cbest.ru/
+Email :  kupinov82@gmail.com
+TG 	  : https://t.me/izofen
 
 1. Настройка конфигурации Apache2.4
 2. Настройка конфигурации MySQl
@@ -16,14 +18,20 @@
 12 Управление зоной DNS
 13 Добавление сертификатов SSL
  
-
-
 ![Пример изображения](http://master1cbest.ru/picture/site/site01.png)
+
 ![Пример изображения](http://master1cbest.ru/picture/site/site02.png)
+
 ![Пример изображения](http://master1cbest.ru/picture/site/site03.png)
+
 ![Пример изображения](http://master1cbest.ru/picture/site/site04.png)
+
 ![Пример изображения](http://master1cbest.ru/picture/site/site05.png)
+
 ![Пример изображения](http://master1cbest.ru/picture/site/site06.png)
+
 ![Пример изображения](http://master1cbest.ru/picture/site/site07.png)
+
 ![Пример изображения](http://master1cbest.ru/picture/site/site08.png)
+
 ![Пример изображения](http://master1cbest.ru/picture/site/site09.png)
