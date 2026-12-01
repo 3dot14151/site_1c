@@ -1,8 +1,8 @@
 #1С: Управление сайтом компании.
 
-Сайт автора : https://master1cbest.ru/
-Email :  kupinov82@gmail.com
-TG 	  : https://t.me/izofen
+Сайт автора : https://master1cbest.ru/ <br>
+Email :  kupinov82@gmail.com  <br>
+TG 	  : https://t.me/izofen  <br>
 
 1. Настройка конфигурации Apache2.4
 2. Настройка конфигурации MySQl
