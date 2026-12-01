@@ -2,8 +2,6 @@
 Управление сайтом через 1С Предприятие. Apache24, MySQL, PHP, htaccess, sitemap.xml, robot.txt, DNS, SSL
 
 
-1. Управление сайтом компании.
-
 1. Настройка конфигурации Apache2.4
 2. Настройка конфигурации MySQl
 3. Настройка PHP Конфигурации
@@ -17,3 +15,15 @@
 11 Работа с фаqлом robot.txt - Запрет на индекирование
 12 Управление зоной DNS
 13 Добавление сертификатов SSL
+ 
+
+
+![Пример изображения](http://master1cbest.ru/picture/site/site01.png)
+![Пример изображения](http://master1cbest.ru/picture/site/site02.png)
+![Пример изображения](http://master1cbest.ru/picture/site/site03.png)
+![Пример изображения](http://master1cbest.ru/picture/site/site04.png)
+![Пример изображения](http://master1cbest.ru/picture/site/site05.png)
+![Пример изображения](http://master1cbest.ru/picture/site/site06.png)
+![Пример изображения](http://master1cbest.ru/picture/site/site07.png)
+![Пример изображения](http://master1cbest.ru/picture/site/site08.png)
+![Пример изображения](http://master1cbest.ru/picture/site/site09.png)
